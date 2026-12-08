@@ -30,7 +30,7 @@ constraints:
           - GRCh38:chr17
           - ga4gh:SQ.dLZ15tNO1Ur0IcGjwc3Sdi_0A6Yf4zm7
         type: SequenceReference
-        refgetAccession: SQ.F-LrLMe1SRpfUZHkQmvkVKFEGaoDeHul
+        refgetAccession: SQ.dLZ15tNO1Ur0IcGjwc3Sdi_0A6Yf4zm7
       start:
         - null
         - 7668420
