@@ -1,0 +1,168 @@
+id: catvrs.composite.example:7
+type: CompositeCategoricalVariant
+name: NOT KIT D816V AND ( KIT V560G OR KIT D816Y OR KIT D816F )
+description: An optional field to describe this Composite Categorical Variant.
+mappings:
+  - coding:
+      name: NOT KIT D816V AND ( KIT V560G OR KIT D816Y OR KIT D816F )
+      system: https://civicdb.org
+      code: civic.mpid:4355
+      iris:
+        - https://civicdb.org/molecular-profiles/4355/summary
+    relation: exactMatch
+elements:
+  - type: CategoricalVariantCriterion
+    subject:
+      id: civic.vid:65
+      type: CategoricalVariant
+      name: KIT D816V
+      aliases:
+        - KIT p.D816V
+        - NP_000213.1:p.Asp816Val
+      constraints:
+        - type: DefiningAlleleConstraint
+          allele:
+            id: ga4gh:VA.nhiDwIq1klrGm3wtWO4a4BiS0jdW79Wd
+            type: Allele
+            name: NP_000213.1:p.Asp816Val
+            description: VRS variation of NP_000213.1:p.Asp816Val, generated with the VICC Variation Normalizer (https://github.com/cancervariants/variation-normalization).
+            digest: nhiDwIq1klrGm3wtWO4a4BiS0jdW79Wd
+            expressions:
+              - syntax: hgvs.p
+                value: NP_000213.1:p.Asp816Val
+            location:
+              id: ga4gh:SL.FDPpCHrDqH_pR10oxpHZ17tyGhZXVnsj
+              description: Amino acid position 816 of the Refseq protein NP_000213.1, which is the protein product of the MANE Select coding transcript for KIT (NM_000222.3).
+              type: SequenceLocation
+              digest: FDPpCHrDqH_pR10oxpHZ17tyGhZXVnsj
+              sequenceReference:
+                id: refseq:NP_000213.1
+                name: NP_000213.1
+                description: The protein product of the KIT MANE Select coding transcript (NM_000222.3), corresponding to the Refseq protein accession NP_000213.1.
+                type: SequenceReference
+                refgetAccession: SQ.TcMVFj5kDODDWpiy1d_1-3_gOf4BYaAB
+                residueAlphabet: aa
+              start: 815
+              end: 816
+            state:
+              type: LiteralSequenceExpression
+              sequence: V
+    presence: absent
+  - id: catvrs.composite.example:7.1
+    type: CompositeCategoricalVariant
+    name: KIT V560G OR KIT D816Y OR KIT D816F
+    description: An optional field to describe this Composite Categorical Variant.
+    elements:
+      - type: CategoricalVariantCriterion
+        subject:
+          id: civic.vid:972
+          type: CategoricalVariant
+          name: KIT V560G
+          aliases:
+            - KIT p.V560G
+            - NP_000213.1:p.Val560Gly
+          constraints:
+            - type: DefiningAlleleConstraint
+              allele:
+                id: ga4gh:VA.UacbHqxOkMpOchUT0DLVp6_EegiK-dov
+                type: Allele
+                name: NP_000213.1:p.Val560Gly
+                description: VRS variation of NP_000213.1:p.Val560Gly, generated with the VICC Variation Normalizer (https://github.com/cancervariants/variation-normalization).
+                digest: UacbHqxOkMpOchUT0DLVp6_EegiK-dov
+                expressions:
+                  - syntax: hgvs.p
+                    value: NP_000213.1:p.Val560Gly
+                location:
+                  id: ga4gh:SL.ut8WaJpzFQEZEFld03K02Dq2_ehppFcN
+                  description: Amino acid position 560 of the Refseq protein NP_000213.1, which is the protein product of the MANE Select coding transcript for KIT (NM_000222.3).
+                  type: SequenceLocation
+                  digest: ut8WaJpzFQEZEFld03K02Dq2_ehppFcN
+                  sequenceReference:
+                    id: refseq:NP_000213.1
+                    name: NP_000213.1
+                    description: The protein product of the KIT MANE Select coding transcript (NM_000222.3), corresponding to the Refseq protein accession NP_000213.1.
+                    type: SequenceReference
+                    refgetAccession: SQ.TcMVFj5kDODDWpiy1d_1-3_gOf4BYaAB
+                    residueAlphabet: aa
+                  start: 559
+                  end: 560
+                state:
+                  type: LiteralSequenceExpression
+                  sequence: G
+        presence: present
+      - type: CategoricalVariantCriterion
+        subject:
+          id: civic.vid:984
+          type: CategoricalVariant
+          name: KIT D816Y
+          aliases:
+            - KIT p.D816Y
+            - NP_000213.1:p.Asp816Tyr
+          constraints:
+            - type: DefiningAlleleConstraint
+              allele:
+                id: ga4gh:VA.z7vbbLJbUsZ5eGns6-z9guI2aadiewsb
+                type: Allele
+                name: NP_000213.1:p.Asp816Tyr
+                description: VRS variation of NP_000213.1:p.Asp816Tyr, generated with the VICC Variation Normalizer (https://github.com/cancervariants/variation-normalization).
+                digest: z7vbbLJbUsZ5eGns6-z9guI2aadiewsb
+                expressions:
+                  - syntax: hgvs.p
+                    value: NP_000213.1:p.Asp816Tyr
+                location:
+                  id: ga4gh:SL.FDPpCHrDqH_pR10oxpHZ17tyGhZXVnsj
+                  description: Amino acid position 816 of the Refseq protein NP_000213.1, which is the protein product of the MANE Select coding transcript for KIT (NM_000222.3).
+                  type: SequenceLocation
+                  digest: FDPpCHrDqH_pR10oxpHZ17tyGhZXVnsj
+                  sequenceReference:
+                    id: refseq:NP_000213.1
+                    name: NP_000213.1
+                    description: The protein product of the KIT MANE Select coding transcript (NM_000222.3), corresponding to the Refseq protein accession NP_000213.1.
+                    type: SequenceReference
+                    refgetAccession: SQ.TcMVFj5kDODDWpiy1d_1-3_gOf4BYaAB
+                    residueAlphabet: aa
+                  start: 815
+                  end: 816
+                state:
+                  type: LiteralSequenceExpression
+                  sequence: Y
+        presence: present
+      - type: CategoricalVariantCriterion
+        subject:
+          id: civic.vid:4419
+          type: CategoricalVariant
+          name: KIT D816F
+          aliases:
+            - KIT p.D816F
+            - NP_000213.1:p.Asp816Phe
+          constraints:
+            - type: DefiningAlleleConstraint
+              allele:
+                id: ga4gh:VA.SITgAKLvDNM2GKrDDd97wIwzNDQDh-MA
+                type: Allele
+                name: NP_000213.1:p.Asp816Phe
+                description: VRS variation of NP_000213.1:p.Asp816Phe, generated with the VICC Variation Normalizer (https://github.com/cancervariants/variation-normalization).
+                digest: SITgAKLvDNM2GKrDDd97wIwzNDQDh-MA
+                expressions:
+                  - syntax: hgvs.p
+                    value: NP_000213.1:p.Asp816Phe
+                location:
+                  id: ga4gh:SL.FDPpCHrDqH_pR10oxpHZ17tyGhZXVnsj
+                  description: Amino acid position 816 of the Refseq protein NP_000213.1, which is the protein product of the MANE Select coding transcript for KIT (NM_000222.3).
+                  type: SequenceLocation
+                  digest: FDPpCHrDqH_pR10oxpHZ17tyGhZXVnsj
+                  sequenceReference:
+                    id: refseq:NP_000213.1
+                    name: NP_000213.1
+                    description: The protein product of the KIT MANE Select coding transcript (NM_000222.3), corresponding to the Refseq protein accession NP_000213.1.
+                    type: SequenceReference
+                    refgetAccession: SQ.TcMVFj5kDODDWpiy1d_1-3_gOf4BYaAB
+                    residueAlphabet: aa
+                  start: 815
+                  end: 816
+                state:
+                  type: LiteralSequenceExpression
+                  sequence: F
+        presence: present
+    operator: OR
+operator: AND

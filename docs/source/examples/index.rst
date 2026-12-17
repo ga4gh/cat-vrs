@@ -53,10 +53,11 @@ In addition, :ref:`BRAF V600 (annotated) <BrafV600Annotated>` and :ref:`TP53 Los
 
 - :ref:`BCR::ABL1 and ABL1 p.T315I <CompositeEx1>`
 - :ref:`Hormone Receptor Positive <CompositeEx2>`
-- :ref:`KIT p.D817V negative <CompositeEx3>`
+- :ref:`KIT p.D816V negative <CompositeEx3>`
 - :ref:`KRAS and NRAS wild type <CompositeEx4>`
 - :ref:`TP53 wild type <CompositeEx5>`
 - :ref:`TP53 wild type and MDM2 amplification <CompositeEx6>`
+- :ref:`NOT KIT D816V AND ( KIT V560G OR KIT D816Y OR KIT D816F ) <CompositeEx7>`
 
 .. rubric:: Compound Heterozygotes
 

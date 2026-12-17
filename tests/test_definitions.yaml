@@ -49,6 +49,8 @@ tests:
     definition: CompositeCategoricalVariant
   - test_file: composite-ex6.yaml
     definition: CompositeCategoricalVariant
+  - test_file: composite-ex7.yaml
+    definition: CompositeCategoricalVariant
   - test_file: compound-het-1.yaml
     definition: CompositeCategoricalVariant
   - test_file: compound-het-2.yaml

@@ -22,6 +22,7 @@ The following examples utilize this class:
 - :ref:`KRAS and NRAS wild type <CompositeEx4>`
 - :ref:`TP53 wild type <CompositeEx5>`
 - :ref:`TP53 wild type and MDM2 amplification <CompositeEx6>`
+- :ref:`NOT KIT D816V AND ( KIT V560G OR KIT D816Y OR KIT D816F ) <CompositeEx7>`
 
 .. rubric:: Implementation Guidance
    :class: rubric-h2
