@@ -85,4 +85,4 @@ Some CategoricalVariant attributes are inherited from :ref:`gkm-core:Entity`.
 
 **Inherits:** :ref:`Entity`
 
-**Used in:** :ref:`CanonicalAllele`, :ref:`CategoricalCnv`, :ref:`FunctionVariant`, :ref:`GeneFusion`, :ref:`ProteinSequenceConsequence`
+**Used in:** :ref:`CanonicalAllele`, :ref:`CategoricalCnv`, :ref:`CategoricalVariantCriterion`, :ref:`FunctionVariant`, :ref:`GeneFusion`, :ref:`ProteinSequenceConsequence`

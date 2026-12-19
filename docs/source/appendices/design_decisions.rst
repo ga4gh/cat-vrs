@@ -121,6 +121,68 @@ One property of the base *CategoricalVariant* class in the constraint model is c
 *  `"Categorical variants with Boolean operators” GitHub Discussion <https://github.com/ga4gh/cat-vrs/issues/92>`_
 
 
+.. criterion_presence
+
+Explicit presence or absence for each Categorical Variant Criterion
+===================================================================
+
+**Decision:**
+Each *CategoricalVariantCriterion* wraps a single *CategoricalVariant* and requires a *presence* of either ``present`` or ``absent``; no default is provided.
+
+**Rationale:**
+Requiring presence or absence to be stated explicitly turns a missing value into a validation error, rather than silently treating it as ``present``. Categorical variants with no requirement are simply omitted. A third value (e.g., assessed with either result acceptable, or not measured) was considered but deferred until a concrete use case is provided. For example, a star allele can be represented with ``present`` and ``absent`` criteria, with omitted positions treated as unconstrained, and converted to and from a tabular star allele definition without loss of information.
+
+**Citations:**
+
+*  `2026-12-17 meeting minutes <https://docs.google.com/document/d/1mmA9MXr5bo7tr-l11NcEQb0PWPKZgQez0JnEH-S_x74/edit?tab=t.0>`_
+
+*  `2026-10-07 meeting minutes <https://docs.google.com/document/d/1oI4ir4OzXFvhZNbMVEX-RHGAQ-d2K4lAKP-7lf-uzPc/edit?tab=t.0>`_
+
+*  `2026-09-02 meeting minutes <https://docs.google.com/document/d/1oI4ir4OzXFvhZNbMVEX-RHGAQ-d2K4lAKP-7lf-uzPc/edit?tab=t.0>`_
+
+*  `2026-08-05 meeting minutes <https://docs.google.com/document/d/1oI4ir4OzXFvhZNbMVEX-RHGAQ-d2K4lAKP-7lf-uzPc/edit?tab=t.0>`_
+
+*  `"Categorical variants with Boolean operators" GitHub Issue <https://github.com/ga4gh/cat-vrs/issues/92>`_
+
+*  `"Co-occurring categorical variants and boolean operators" GitHub Discussion <https://github.com/ga4gh/cat-vrs/discussions/241>`_
+
+*  :ref:`Categorical Variant Criterion <CategoricalVariantCriterion>`
+
+
+.. local_negation
+
+Negation scoped to individual Categorical Variant Criteria
+==========================================================
+
+**Decision:**
+Negation is expressed only through a criterion's *presence* (``absent``); *CompositeCategoricalVariant* combines elements with ``AND`` or ``OR`` only. As a result, every schema-valid composite is in negation normal form.
+
+**Rationale:**
+
+#. **Readability:** Nested negations are hard for curators to follow; e.g., ``A AND NOT (B OR NOT (C OR NOT D))`` is clearer as ``A present AND B absent AND (C present OR D absent)``.
+
+#. **Matching:** Each criterion states directly what evidence satisfies it, for human and programmatic matchers alike.
+
+#. **Scope:** A composite only asserts what it states. For example, ruling out a contraindication ("A absent AND B absent") does not by itself establish an indication.
+
+#. **Fewer equivalent forms:** With negation fixed at the criterion, forms such as ``NOT (A OR B)`` and ``A absent AND B absent`` cannot both arise, which simplifies deduplication and comparison.
+
+**Citations:**
+
+*  `2026-12-17 meeting minutes <https://docs.google.com/document/d/1mmA9MXr5bo7tr-l11NcEQb0PWPKZgQez0JnEH-S_x74/edit?tab=t.0>`_
+
+*  `2026-10-07 meeting minutes <https://docs.google.com/document/d/1oI4ir4OzXFvhZNbMVEX-RHGAQ-d2K4lAKP-7lf-uzPc/edit?tab=t.0>`_
+
+*  `2026-09-02 meeting minutes <https://docs.google.com/document/d/1oI4ir4OzXFvhZNbMVEX-RHGAQ-d2K4lAKP-7lf-uzPc/edit?tab=t.0>`_
+
+*  `2026-08-05 meeting minutes <https://docs.google.com/document/d/1oI4ir4OzXFvhZNbMVEX-RHGAQ-d2K4lAKP-7lf-uzPc/edit?tab=t.0>`_
+
+*  `"Categorical variants with Boolean operators" GitHub Issue <https://github.com/ga4gh/cat-vrs/issues/92>`_
+
+*  `"Co-occurring categorical variants and boolean operators" GitHub Discussion <https://github.com/ga4gh/cat-vrs/discussions/241>`_
+
+*  :ref:`Composite Categorical Variant <CompositeCategoricalVariant>`
+
 
 .. including_recipes
 

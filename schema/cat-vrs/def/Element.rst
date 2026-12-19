@@ -37,4 +37,4 @@ The base definition for all identifiable data objects.
       - 0..m
       - A list of extensions to the Entity, that allow for capture of information not directly supported by elements defined in the model.
 
-**Subclasses:** :ref:`Coding`, :ref:`ConceptMapping`, :ref:`Expression`, :ref:`Extension`
+**Subclasses:** :ref:`CategoricalVariantCriterion`, :ref:`Coding`, :ref:`ConceptMapping`, :ref:`Expression`, :ref:`Extension`
